@@ -1,11 +1,11 @@
 # Web framework
-fastapi==0.165.0
-uvicorn[standard]==0.54.0
+fastapi==0.165.1
+uvicorn[standard]==0.55.0
 
 # Database
-sqlalchemy==2.0.30
-psycopg2-binary==2.9.9
-alembic==1.13.1
+sqlalchemy==2.1.9
+psycopg2-binary==2.9.13
+alembic==1.20.1
 
 # Validation
 pydantic==2.14.4
@@ -14,17 +14,17 @@ pydantic==2.14.4
 redis==5.0.6
 
 # Rate limiting
-slowapi==0.1.9
+slowapi==0.1.10
 
 # Auth
 pyjwt==2.15.1
-passlib[bcrypt]==1.7.4
+passlib[bcrypt]==1.9.6
 bcrypt==4.0.1
 python-multipart==0.0.34
 
 # Observability
 prometheus-fastapi-instrumentator==8.1.0
-opentelemetry-sdk==1.45.2
-opentelemetry-exporter-otlp-proto-http==1.45.2
+opentelemetry-sdk==1.45.3
+opentelemetry-exporter-otlp-proto-http==1.45.3
 opentelemetry-instrumentation-fastapi==0.66b2
 opentelemetry-instrumentation-sqlalchemy==0.66b2
